@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 
 # Base Image
-FROM ghcr.io/wepeell/wepos:latest@sha256:e5257a294a0a1ce70d81a08bd1dd62f108499122b65f7aecae0974262b12da4b
+FROM ghcr.io/wepeell/wepos:latest@sha256:f2ccfb1c225db38814a218398d79a90a8df52cfff7b52ef30f1b0c8c2e8a7c62
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
